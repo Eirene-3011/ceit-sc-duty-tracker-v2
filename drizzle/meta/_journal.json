@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1774144903914,
+      "tag": "0000_cold_spitfire",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1774145174537,
+      "tag": "0001_even_goblin_queen",
+      "breakpoints": true
+    }
+  ]
+}
